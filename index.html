@@ -928,7 +928,7 @@
           </svg>
           <span>100%<br>Certified<br>Legendary</span>
         </div>
-        <div class="stat-pill"><strong id="stat-visible">28</strong> pins</div>
+        <div class="stat-pill"><strong id="stat-visible">32</strong> pins</div>
         <div class="stat-pill"><strong id="stat-voted">1</strong> locked in</div>
         <button class="btn btn-yellow" id="btn-copy-votes" type="button">Copy Shortlist</button>
       </div>
@@ -950,7 +950,7 @@
         <div class="sitter-pill">
           <div class="s-day">Mon, Dec 28</div>
           <div class="s-tag">YES · Confirmed</div>
-          <div class="s-note">Late-start SF afternoon (after 1 PM) + Foreign Cinema 7:45 PM.</div>
+          <div class="s-note">Ferry Building after 1 PM, optional indoor stops, Foreign Cinema 7:45 PM.</div>
         </div>
         <div class="sitter-pill" style="background:#e0f2fe;border-color:#0284c7;">
           <div class="s-day" style="color:#075985;">Wed, Dec 30</div>
@@ -1040,7 +1040,7 @@
           <button class="rtab" data-region="marin" type="button">Marin &amp; North Bay</button>
           <button class="rtab" data-region="napa" type="button">Napa Valley</button>
           <button class="rtab" data-region="carmel" type="button">Carmel / Monterey</button>
-          <span class="map-toolbar-right" id="map-count-label">Showing 28 pins</span>
+          <span class="map-toolbar-right" id="map-count-label">Showing 32 pins</span>
         </div>
         <div class="svg-wrap">
           <svg id="map-svg" viewBox="0 0 800 550" role="img" aria-label="Interactive Bay Area, Napa Valley, Marin, and Carmel map"></svg>
@@ -1143,12 +1143,12 @@
     },
     {
       id: 'mon', short: 'Mon Dec 28', full: 'Monday, Dec 28', dry: false, tempBay: 'Rain', rainPct: '75%',
-      bayDetail: 'Rain (~75%)', napa: '50/47°F (75% rain)', carmel: '61/50°F (isolated tstorms)',
+      bayDetail: 'Rain; coastal flood advisory (high tide ~2:20 PM)', napa: '50/47°F (75% rain)', carmel: '61/50°F (isolated tstorms)',
       sitter: 'YES · Confirmed', sitterClass: 'yes',
-      theme: 'Late-start SF afternoon → Foreign Cinema dinner!',
-      note: 'Will works until 1:00 PM PT. Deli Board is closed Mondays; skip it. Baked Bear North Beach is open 11 AM–midnight. BOOKED: Foreign Cinema Reservation at 7:45–8:45 PM PT (request indoor or covered seating due to rain).',
+      theme: 'Ferry Building → SF afternoon → Foreign Cinema!',
+      note: "<strong>Today’s plan · Monday, Dec 28</strong><br><strong>1–2 PM:</strong> Head into SF after Will finishes work.<br><strong>2–3:30 PM:</strong> <a href=\"https://www.ferrybuildingmarketplace.com/visit/\" target=\"_blank\" rel=\"noopener noreferrer\">Ferry Building</a> — planned stop for a light lunch, coffee and indoor shops (no Monday farmers market).<br><strong>3:30–5 PM · Suggested:</strong> <a href=\"https://www.sfmoma.org/visit/\" target=\"_blank\" rel=\"noopener noreferrer\">SFMOMA</a> (closes 5 PM) if raining; or <a href=\"https://www.goldengatefortunecookies.com/visit\" target=\"_blank\" rel=\"noopener noreferrer\">Fortune Cookie Factory</a> (closes 6:30 PM) + <a href=\"https://citylights.com/\" target=\"_blank\" rel=\"noopener noreferrer\">City Lights</a> (closes 10 PM) in Chinatown/North Beach if rain lets up. Baked Bear is optional.<br><strong>5–7 PM · Flexible:</strong> Head toward the Mission, browse Valencia Street or find a cozy cafe if time allows.<br><strong>7:45 PM · BOOKED:</strong> Foreign Cinema (existing reservation time; dinner around 7 PM was discussed). Allow travel and parking time; ask for indoor or covered seating.<br><strong>Weather:</strong> <a href=\"https://beta.weather.gov/forecast/county/06075/\" target=\"_blank\" rel=\"noopener noreferrer\">NWS coastal flood advisory</a> today; high tide ~2:20 PM. Stay inside the marketplace; avoid piers, flooded sidewalks and roads. Deli Board is closed Mondays. Afternoon options are suggestions, not reservations.",
       noteWarn: true, booked: true,
-      spots: ['china-live', 'house-of-nanking', 'baked-bear', 'foreign-cinema']
+      spots: ['ferry-building', 'sfmoma', 'fortune-cookie', 'city-lights', 'baked-bear', 'foreign-cinema']
     },
     {
       id: 'tue', short: 'Tue Dec 29', full: 'Tuesday, Dec 29', dry: false, tempBay: 'Stormy', rainPct: '85%',
@@ -1207,7 +1207,10 @@
     { id: 'deli-board', name: 'Deli Board', category: 'sandwiches', region: ['all', 'sf'], lat: 37.7776, lon: -122.4070, address: '1058 Folsom St, San Francisco, CA 94103', neighborhood: 'SoMa', hours: 'Tue–Sun 11 AM–3 PM; closed Mondays (last order 2:50 PM or earlier if at capacity)', jenNotes: 'Beloved SF sandwich shop known for stacked hot/cold specialty sandwiches on fresh rolls.', weatherFit: 'Closed Mon Dec 28; do not plan Monday lunch here.', recDay: 'wed', recDayLabel: 'Tue–Sun only; closed Mon', status: 'Option', sfOffset: [14, 12], sfAnchor: 'start' },
     { id: 'baked-bear', name: 'Baked Bear', category: 'dessert', region: ['all', 'sf'], lat: 37.7981, lon: -122.4072, address: '303 Columbus Ave (North Beach) · Also 2824 Jones St (Fisherman’s Wharf)', neighborhood: 'North Beach / Fisherman’s Wharf', hours: 'North Beach (303 Columbus): 11 AM–midnight; confirm holiday hours', jenNotes: 'Custom warm cookie & brownie ice cream sandwiches — officially endorsed by the Will Cone Photo!', weatherFit: 'Fun quick indoor treat stop before/after SF dinner.', recDay: 'mon', recDayLabel: 'Mon, Dec 28', status: 'Backup', sfOffset: [12, -16], sfAnchor: 'start' },
     { id: 'alcatraz', name: 'Alcatraz Day Tour (Pier 33 / Island)', category: 'areas', region: ['all', 'sf'], lat: 37.8270, lon: -122.4230, address: 'Pier 33 Alcatraz Landing, Embarcadero at Bay St, San Francisco, CA 94111', neighborhood: 'San Francisco Bay / Pier 33', hours: 'Daytime only; earlier options 12:00, 12:30, 1:35 PM (check current availability)', jenNotes: 'Tentative / not booked. $47.95/adult per NPS; round-trip ferry and Cellhouse Audio Tour. Midday lunch conflict; Night and Behind the Scenes were sold out at the earlier check.', weatherFit: 'High Wind and Flood Watches; check operator status and favor an indoor alternative if unsafe.', recDay: 'wed', recDayLabel: 'Wed, Dec 30 (Afternoon/Eve)', status: 'Option / Not booked', url: 'https://alcatrazcitycruises.com/en-us/tickets/alcatraz-day-tour', sfOffset: [14, 4], sfAnchor: 'start' },
-    { id: 'ferry-building', name: 'Ferry Building / Embarcadero', category: 'areas', region: ['all', 'sf'], lat: 37.7954, lon: -122.3936, address: '1 Ferry Building, San Francisco, CA 94105', neighborhood: 'Embarcadero', hours: 'Daily 6 AM–10 PM (shops/market vary)', jenNotes: 'Historic waterfront marketplace with artisan food stalls, coffee, and Bay Bridge views.', weatherFit: 'Great on Sun Dec 27 dry window OR as a covered stroll in light rain.', recDay: 'sun', recDayLabel: 'Sun, Dec 27', status: 'Recommended', sfOffset: [16, -20], sfAnchor: 'start' },
+    { id: 'ferry-building', name: 'Ferry Building / Embarcadero', category: 'areas', region: ['all', 'sf'], lat: 37.7954, lon: -122.3936, address: '1 Ferry Building, San Francisco, CA 94105', neighborhood: 'Embarcadero', hours: 'Daily 6 AM–10 PM (shops/market vary)', jenNotes: 'Planned Monday afternoon stop: light lunch, coffee and indoor food shops. No farmers market on Mondays.', weatherFit: 'Coastal Flood Advisory today: stay indoors and avoid piers or flooded areas.', recDay: 'mon', recDayLabel: 'Mon, Dec 28 · 2–3:30 PM (suggested time)', status: 'Planned', url: 'https://www.ferrybuildingmarketplace.com/visit/', sfOffset: [16, -20], sfAnchor: 'start' },
+    {"id":"sfmoma","name":"SFMOMA","category":"areas","region":["all","sf"],"lat":37.7857,"lon":-122.4011,"address":"151 Third St, San Francisco, CA 94103","neighborhood":"SoMa","hours":"Monday 10 AM–5 PM","jenNotes":"Indoor modern art galleries; an optional afternoon escape after the Ferry Building. No tickets purchased.","weatherFit":"Best option if rain is heavy.","recDay":"mon","recDayLabel":"Mon, Dec 28 · 3:30–5 PM option","status":"Option / Not booked","url":"https://www.sfmoma.org/visit/","sfOffset":[-12,22],"sfAnchor":"end"},
+    {"id":"fortune-cookie","name":"Fortune Cookie Factory","category":"dessert","region":["all","sf"],"lat":37.7957,"lon":-122.408,"address":"56 Ross Alley, San Francisco, CA 94108","neighborhood":"Chinatown","hours":"Monday 9 AM–6:30 PM","jenNotes":"Watch fortune cookies folded by hand; grab a small souvenir. Can be a short outdoor wait.","weatherFit":"Optional if rain eases; skip if the line is exposed.","recDay":"mon","recDayLabel":"Mon, Dec 28 · Afternoon option","status":"Option","url":"https://www.goldengatefortunecookies.com/visit","sfOffset":[-15,43],"sfAnchor":"end"},
+    {"id":"city-lights","name":"City Lights Booksellers","category":"areas","region":["all","sf"],"lat":37.7976,"lon":-122.4066,"address":"261 Columbus Ave, San Francisco, CA 94133","neighborhood":"North Beach","hours":"Monday 10 AM–10 PM","jenNotes":"Historic independent bookstore near Chinatown, an optional stop before driving toward the Mission.","weatherFit":"Indoor browsing; take a ride if rain is heavy.","recDay":"mon","recDayLabel":"Mon, Dec 28 · Afternoon option","status":"Option","url":"https://citylights.com/","sfOffset":[40,-36],"sfAnchor":"start"},
     { id: 'baker-beach', name: 'Baker Beach', category: 'areas', region: ['all', 'sf'], lat: 37.7932, lon: -122.4840, address: 'Gibson Rd / Lincoln Blvd, Presidio, San Francisco, CA', neighborhood: 'Presidio / Sea Cliff', hours: 'Daylight hours', jenNotes: 'Mile-long beach with iconic unobstructed views of the Golden Gate Bridge.', weatherFit: 'Sun Dec 27 ONLY (dry window). Skip Tue Dec 29 due to Coastal Flood Advisory.', recDay: 'sun', recDayLabel: 'Sun, Dec 27', status: 'Recommended', sfOffset: [0, 20], sfAnchor: 'middle' },
     { id: 'muir-woods', name: 'Muir Woods National Monument', category: 'areas', region: ['all', 'marin'], lat: 37.8966, lon: -122.5808, address: '1 Muir Woods Rd, Mill Valley, CA 94941', neighborhood: 'Marin County', hours: 'Daily 8 AM–4:30 PM (advance parking reservation required)', jenNotes: 'Towering coastal old-growth redwoods just north of the Golden Gate.', weatherFit: 'Caveat: wet weather / mud & slick boardwalks on rainy days.', recDay: 'sun', recDayLabel: 'Backup (Dry only)', status: 'Backup' },
     { id: 'marin', name: 'Marin (Headlands / Mill Valley)', category: 'areas', region: ['all', 'marin'], lat: 37.8270, lon: -122.4995, address: 'Marin Headlands / Conzelman Rd, Sausalito, CA', neighborhood: 'Marin Headlands', hours: 'Daylight hours', jenNotes: 'Sweeping Golden Gate & SF skyline viewpoints and hillside coastal trails.', weatherFit: 'Best on clear windows (Sun Dec 27 afternoon); skip in fog/wind.', recDay: 'sun', recDayLabel: 'Sun, Dec 27 (Backup)', status: 'Backup' },

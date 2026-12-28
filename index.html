@@ -938,7 +938,7 @@
 
 <main class="container">
 
-  <!-- Order of Operations + Mozz Sitter Summary -->
+  <!-- Mozz Sitter Summary -->
   <div class="top-grid">
     <section class="card" aria-label="Mozz Sitter Summary">
       <div class="floating-stamp left" id="fstamp-2" data-pol="cinco" style="left:auto;right:-10px;top:-20px;transform:rotate(11deg);"><span class="fs-cap">WILL-<br>POWERED</span></div>
@@ -949,13 +949,13 @@
       <div class="sitter-grid">
         <div class="sitter-pill">
           <div class="s-day">Mon, Dec 28</div>
-          <div class="s-tag">YES · Top Pick</div>
+          <div class="s-tag">YES · Confirmed</div>
           <div class="s-note">Late-start SF afternoon (after 1 PM) + Foreign Cinema 7:45 PM.</div>
         </div>
         <div class="sitter-pill" style="background:#e0f2fe;border-color:#0284c7;">
           <div class="s-day" style="color:#075985;">Wed, Dec 30</div>
           <div class="s-tag" style="background:#0369a1;">Stronger Opt · Eve</div>
-          <div class="s-note" style="color:#0c4a6e;">Longer afternoon/evening out: Alcatraz Night Tour + SF dinner with Beth, Gabe &amp; Evan.</div>
+          <div class="s-note" style="color:#0c4a6e;">Optional for a longer afternoon/evening outing or SF group dinner; Alcatraz depends on weather and schedule.</div>
         </div>
         <div class="sitter-pill">
           <div class="s-day">Thu, Dec 31</div>
@@ -998,12 +998,19 @@
   </div>
 
   <!-- Weather Strip -->
+  <section class="card" aria-label="National Weather Service alerts" style="margin-top:18px;border:2px solid #b45309;background:#fff7ed;">
+    <div class="card-title" style="padding:0;"><span>⚠️ Weather watches</span><span class="rubber-stamp" style="color:#9a3412;">Check before travel</span></div>
+    <p style="font-size:14px;margin:5px 0;"><strong>High Wind Watch:</strong> Tue Dec 29, 1 PM – Wed Dec 30, 4 PM PT. NWS forecasts possible 30–40 mph winds and gusts up to 60 mph in affected areas.</p>
+    <p style="font-size:14px;margin:5px 0;"><strong>Flood Watch:</strong> Tue Dec 29, 1 PM – Sat Jan 2, 4 AM PT. Heavy rain may flood roads. Bayshore coastal flood alerts also apply around high tides.</p>
+    <p style="font-size:14px;margin:5px 0;"><strong>Plan around the weather:</strong> stay local Tuesday, favor indoor plans Wednesday, and make the Carmel drive conditional on safe roads Thursday. Never drive through floodwater.</p>
+    <p style="font-size:12px;color:#7c2d12;margin-top:8px;">Checked Dec 27 evening PT · <a href="https://beta.weather.gov/forecast/county/06075/" target="_blank" rel="noopener noreferrer">NWS San Francisco</a> · <a href="https://beta.weather.gov/forecast/county/06081/" target="_blank" rel="noopener noreferrer">NWS San Mateo</a> · <a href="https://www.weather.gov/mtr/" target="_blank" rel="noopener noreferrer">Latest alerts</a></p>
+  </section>
   <section class="section" aria-label="Weather Forecast">
     <div class="section-banner">
       <div class="section-banner-wash" data-wash="crane"></div>
       <div>
         <h2>6-Day Weather Window</h2>
-        <p>Verified forecast for Dec 27, 2026 – Jan 1, 2027 (Fri Jan 1 departure at 10:58 AM PT). Tap any day to filter the map &amp; itinerary.</p>
+        <p>Earlier daily forecast for Dec 27, 2026 – Jan 1, 2027; see updated NWS alerts above (Fri Jan 1 departure at 10:58 AM PT). Tap any day to filter the map &amp; itinerary.</p>
       </div>
       <div style="display:flex;align-items:center;gap:10px;"><span class="rubber-stamp blue">Watch Out For Rain, Will!</span><div class="floating-stamp" id="fstamp-4" data-pol="illuminati" style="position:relative;top:0;right:0;width:54px;height:54px;transform:rotate(8deg);cursor:default;"><span class="fs-cap">???</span></div></div>
     </div>
@@ -1137,15 +1144,15 @@
     {
       id: 'mon', short: 'Mon Dec 28', full: 'Monday, Dec 28', dry: false, tempBay: 'Rain', rainPct: '75%',
       bayDetail: 'Rain (~75%)', napa: '50/47°F (75% rain)', carmel: '61/50°F (isolated tstorms)',
-      sitter: 'YES · Top Pick', sitterClass: 'yes',
+      sitter: 'YES · Confirmed', sitterClass: 'yes',
       theme: 'Late-start SF afternoon → Foreign Cinema dinner!',
-      note: 'Will works until 1:00 PM PT. BOOKED: Foreign Cinema Reservation at 7:45–8:45 PM PT (ask for indoor/covered seating due to rain).',
+      note: 'Will works until 1:00 PM PT. Deli Board is closed Mondays; skip it. Baked Bear North Beach is open 11 AM–midnight. BOOKED: Foreign Cinema Reservation at 7:45–8:45 PM PT (request indoor or covered seating due to rain).',
       noteWarn: true, booked: true,
-      spots: ['deli-board', 'china-live', 'house-of-nanking', 'baked-bear', 'foreign-cinema']
+      spots: ['china-live', 'house-of-nanking', 'baked-bear', 'foreign-cinema']
     },
     {
       id: 'tue', short: 'Tue Dec 29', full: 'Tuesday, Dec 29', dry: false, tempBay: 'Stormy', rainPct: '85%',
-      bayDetail: 'Heaviest rain & wind (~85%, 20 mph gusts)', napa: '54/47°F (85% rain)', carmel: '61/49°F (tstorms)',
+      bayDetail: 'Heavy rain; High Wind & Flood Watches start 1 PM', napa: '54/47°F (85% rain)', carmel: '61/49°F (tstorms)',
       sitter: 'Skip', sitterClass: 'skip',
       theme: 'Gabe arrives! Stay local (Redwood City / Peninsula)',
       note: 'Will works until 10:00 AM PT. Heavy storm & wind day — skip coastal drives and enjoy a cozy local Peninsula day welcoming Gabe.',
@@ -1154,11 +1161,11 @@
     },
     {
       id: 'wed', short: 'Wed Dec 30', full: 'Wednesday, Dec 30', dry: false, tempBay: 'Rain', rainPct: '75%',
-      bayDetail: 'Heavy rain (~75%, 15 mph wind)', napa: '55/49°F (75% rain)', carmel: '63/59°F (tstorms, 1.51")',
+      bayDetail: 'Heavy rain; High Wind Watch until 4 PM, Flood Watch ongoing', napa: '55/49°F (75% rain)', carmel: '63/59°F (tstorms, 1.51")',
       sitter: 'Stronger Opt (Eve)', sitterClass: 'opt',
-      theme: 'Alcatraz Night Tour + Open SF Group Dinner (afternoon/evening)',
+      theme: 'Tentative Alcatraz Day Tour or indoor SF afternoon + group dinner',
       note: 'Will works until 10:00 AM PT. Evan: Morning appointment (free after 10:45 AM). Blocked midday: Will & Jen lunch with friends. Afternoon/evening: Beth, Gabe & Evan meet Jen & Will in SF.',
-      alcatrazCallout: '<div class="alc-head"><strong>⛴ Alcatraz Night Tour (Pier 33 → Island)</strong><span class="alc-badge">Planned / Not yet booked</span></div><div><strong>Winter sunset departures:</strong> 3:50 PM or 4:45 PM (~2–3 hrs, from $59.65/adult), includes Cellhouse Audio Tour &amp; round-trip ferry from Pier 33. <a href="https://alcatrazcitycruises.com/tickets/alcatraz-night-tour" target="_blank" rel="noopener noreferrer">Tickets / Info ↗</a></div><div style="margin-top:4px;"><strong>Tip:</strong> Wear warm rain layers (chilly/windy on the boat, rain forecast Wed), then head straight to your open-for-the-group SF dinner pick afterward. <em>(Behind the Scenes Tour at 2:15 PM / 3:20 PM is also an earlier-slot alternative.)</em></div>',
+       alcatrazCallout: '<div class="alc-head"><strong>⛴ Alcatraz Day Tour (Pier 33 → Island)</strong><span class="alc-badge">Option / NOT booked</span></div><div>Earlier Dec 27 check: Night Tour and Behind the Scenes were sold out for five; Day Tour showed 12:00, 12:30, and 1:35 PM options (not rechecked). <strong>$47.95/adult ($239.75 for five)</strong> per NPS. <a href="https://alcatrazcitycruises.com/en-us/tickets/alcatraz-day-tour" target="_blank" rel="noopener noreferrer">Official tickets / live schedule ↗</a></div><div style="margin-top:4px;"><strong>Important:</strong> group lunch conflict, high wind and flood watches, and standard 72-hour refund window already closed for Wednesday departures. Prefer indoor activities unless the ferry operator and group timing work. Do not buy until the plan is agreed.</div><div style="margin-top:8px;"><strong>SF dinner (5, not booked):</strong> China Live indoor tables showed 6:30, 6:45, 7:00, 8:00, 8:15, 8:30, 8:45 and 9:00 PM on OpenTable, checked Dec 27 evening PT; no card required in the returned options. Availability can change. <a href="https://www.opentable.com/r/china-live-san-francisco" target="_blank" rel="noopener noreferrer">Check China Live ↗</a> · House of Nanking walk-in; Cotogna via SevenRooms; Flour + Water, Penny Roma and Rintaro via Resy.</div>',
       noteWarn: false,
       spots: ['alcatraz', 'china-live', 'house-of-nanking', 'original-joes', 'cotogna', 'rintaro', 'penny-roma', 'flour-and-water']
     },
@@ -1167,17 +1174,17 @@
       bayDetail: 'Showers / tstorms (~75%)', napa: '55/48°F (75% rain)', carmel: '61/53°F (tstorms)',
       sitter: 'YES · NYE', sitterClass: 'yes',
       theme: 'Tentative Plan: Carmel-by-the-Sea (~2 hr drive → arrive ~12:00 PM)',
-      note: 'Will works until 10:00 AM PT. Depart RWC ~10:00 AM to arrive in Carmel around noon.',
-      nyeCallout: '<strong>NYE Hours (Dec 31):</strong> Retail/boutiques typically close early <strong>~4:00 PM</strong> (a few stay open until 5–6 PM), giving ~3.5–4 hrs of shopping. Restaurants &amp; wine bars stay open late (e.g., <strong>Grasing’s</strong> dinner until 10:00 PM, <strong>VinBar Carmel</strong> 9:30 PM–12:30 AM).',
+      note: 'Will works until 10:00 AM PT. Carmel is tentative only, dependent on current road/weather conditions. If driving is hazardous, choose a local or indoor SF plan instead.',
+       nyeCallout: '<strong>NYE options (5, NOT booked):</strong> Carmel boutiques may close early; verify holiday hours. Check directly with Grasing’s, La Bicyclette and Dametra Cafe for holiday dining; availability not verified. <strong>Indoor SF backup:</strong> Perry’s Embarcadero showed 4:30, 4:45, 5:00 and 5:15 PM through OpenTable (Dec 27 evening PT check; no card required in returned options). <a href="https://www.opentable.com/perrys-embarcadero" target="_blank" rel="noopener noreferrer">Check Perry’s ↗</a> · Availability can change. Flood Watch remains active.',
       noteWarn: false,
-      spots: ['carmel', 'pebble-beach', 'monterey']
+      spots: ['carmel', 'pebble-beach', 'monterey', 'perrys']
     },
     {
       id: 'fri', short: 'Fri Jan 1', full: 'Friday, Jan 1 (New Year’s)', dry: false, tempBay: 'Lt. Rain', rainPct: '75%',
       bayDetail: 'Light rain (~75%)', napa: '51/45°F (75% rain)', carmel: '58/50°F (tstorms)',
       sitter: 'Skip', sitterClass: 'skip',
       theme: 'Departure Day — Will & Jen fly out at 10:58 AM PT',
-      note: 'Early morning SFO drop-off! Note: Sat, Jan 2 is no longer part of Jen & Will’s visit.',
+      note: 'Early morning SFO drop-off; allow extra travel time for rain and possible flooding. Note: Sat, Jan 2 is no longer part of Jen & Will’s visit.',
       noteWarn: false,
       spots: ['redwood-city']
     }
@@ -1185,21 +1192,21 @@
 
   const PLACES = [
     { id: 'redwood-city', name: 'Home Base — Redwood City', category: 'home', region: ['all'], lat: 37.4852, lon: -122.2364, address: 'Redwood City, CA (Peninsula)', neighborhood: 'Mid-Peninsula', hours: 'Basecamp all week', jenNotes: 'Evan & Beth’s official Tour HQ (~35–45 min south of SF, ~1.5 hr to Napa, ~1.75–2 hr to Carmel/Monterey).', weatherFit: 'All weather — great launchpad.', recDay: 'all', recDayLabel: 'Dec 27 – Jan 1', status: 'Home Base' },
-    { id: 'china-live', name: 'China Live', category: 'chinese', region: ['all', 'sf'], lat: 37.7976, lon: -122.4079, address: '644 Broadway, San Francisco, CA 94133', neighborhood: 'Chinatown', hours: 'Mon–Thu 12–9 PM · Fri 12–9:30 PM · Sat 4–9:30 PM · Sun 4–9 PM', jenNotes: '30,000 sq ft culinary marketplace in Chinatown with dumplings, roast duck, and bar seating.', weatherFit: 'Great rainy-day indoor pick (spacious & lively).', recDay: 'mon', recDayLabel: 'Mon, Dec 28', status: 'Recommended', sfOffset: [-34, -18], sfAnchor: 'start' },
+    { id: 'china-live', name: 'China Live', category: 'chinese', region: ['all', 'sf'], lat: 37.7976, lon: -122.4079, address: '644 Broadway, San Francisco, CA 94133', neighborhood: 'Chinatown', hours: 'Mon–Thu 12–9 PM · Fri 12–9:30 PM · Sat 4–9:30 PM · Sun 4–9 PM', jenNotes: '30,000 sq ft culinary marketplace in Chinatown with dumplings, roast duck, and bar seating.', weatherFit: 'Great rainy-day indoor pick (spacious & lively).', recDay: 'wed', recDayLabel: 'Wed, Dec 30 dinner option', status: 'Option / Not booked', sfOffset: [-34, -18], sfAnchor: 'start' },
     { id: 'house-of-nanking', name: 'House of Nanking', category: 'chinese', region: ['all', 'sf'], lat: 37.7963, lon: -122.4053, address: '919 Kearny St, San Francisco, CA 94133', neighborhood: 'Chinatown', hours: 'Daily 11 AM–9 PM', jenNotes: 'Iconic no-frills Chinatown institution known for fast-paced service and hearty Chinese dishes.', weatherFit: 'Cozy indoor meal; line may spill outside in rain.', recDay: 'mon', recDayLabel: 'Mon, Dec 28 (Backup)', status: 'Backup', sfOffset: [-26, 20], sfAnchor: 'end' },
     { id: 'rintaro', name: 'Rintaro', category: 'chinese', region: ['all', 'sf'], lat: 37.7681, lon: -122.4150, address: '82 14th St, San Francisco, CA 94103', neighborhood: 'Mission', hours: 'Daily 5–10 PM', jenNotes: 'Japanese izakaya (listed under Jen’s Chinese/Asian recs). Redwood booths, cedar bar, yakitori & handmade udon.', weatherFit: 'Great indoor dinner pick; covered courtyard.', recDay: 'wed', recDayLabel: 'Wed, Dec 30', status: 'Recommended', sfOffset: [-14, -12], sfAnchor: 'end' },
     { id: 'original-joes', name: "Original Joe's + Little OJs", category: 'italian', region: ['all', 'sf'], lat: 37.8007, lon: -122.4092, address: '601 Union St, San Francisco, CA 94133 (Little OJs: 2301 Chestnut St / 393 West Portal Ave)', neighborhood: 'North Beach', hours: 'Mon–Thu 4–10 PM · Fri 11:30 AM–10 PM · Sat 11 AM–10 PM · Sun 11 AM–9 PM', jenNotes: 'Classic red-sauce Italian-American spot overlooking Washington Square Park; Little Original Joe’s offers casual deli takeout.', weatherFit: 'Top rainy-day comfort dinner — warm booths & martinis.', recDay: 'tue', recDayLabel: 'Tue, Dec 29', status: 'Recommended', sfOffset: [-34, -4], sfAnchor: 'end' },
     { id: 'flour-and-water', name: 'Flour + Water', category: 'italian', region: ['all', 'sf'], lat: 37.7589, lon: -122.4122, address: '2401 Harrison St, San Francisco, CA 94110', neighborhood: 'Mission', hours: 'Daily 5–9:30 PM', jenNotes: 'Celebrated Mission pasta institution — handmade seasonal pastas & wood-fired pizzas.', weatherFit: 'Excellent stormy-night indoor dinner.', recDay: 'wed', recDayLabel: 'Wed, Dec 30 / Thu, Dec 31', status: 'Recommended', sfOffset: [16, 20], sfAnchor: 'start' },
     { id: 'penny-roma', name: 'Penny Roma', category: 'italian', region: ['all', 'sf'], lat: 37.7592, lon: -122.4112, address: '3000 20th St, San Francisco, CA 94110', neighborhood: 'Mission', hours: 'Mon–Sat 5:30–10 PM · Sun 5:30–9 PM', jenNotes: 'Sister restaurant right next to Flour + Water serving modern Roman-inspired pastas & dishes.', weatherFit: 'Great indoor evening spot (skip patio in heavy rain).', recDay: 'wed', recDayLabel: 'Wed, Dec 30', status: 'Recommended', sfOffset: [18, -10], sfAnchor: 'start' },
     { id: 'cotogna', name: 'Cotogna', category: 'italian', region: ['all', 'sf'], lat: 37.7975, lon: -122.4034, address: '490 Pacific Ave, San Francisco, CA 94133', neighborhood: 'Jackson Square', hours: 'Daily lunch & dinner (check Resy/Tock availability)', jenNotes: 'Rustic Italian tavern known for wood-fired dishes, agnolotti, and celebratory atmosphere.', weatherFit: 'Ideal cozy rainy-night or NYE indoor reservation.', recDay: 'tue', recDayLabel: 'Tue, Dec 29 / Thu, Dec 31', status: 'Recommended', sfOffset: [12, 16], sfAnchor: 'start' },
-    { id: 'perrys', name: "Perry's (Embarcadero)", category: 'american', region: ['all', 'sf'], lat: 37.7924, lon: -122.3917, address: '155 Steuart St, San Francisco, CA 94105', neighborhood: 'Embarcadero', hours: 'Mon–Fri 11:30 AM–9 PM · Sat 11 AM–9 PM · Sun 11 AM–8:30 PM', jenNotes: 'Classic SF American saloon & grill right by the Embarcadero / Ferry Building (also has a Union St branch).', weatherFit: 'Easy indoor brunch/lunch in light rain.', recDay: 'fri', recDayLabel: 'Fri, Jan 1', status: 'Recommended', sfOffset: [16, 16], sfAnchor: 'start' },
+    { id: 'perrys', name: "Perry's (Embarcadero)", category: 'american', region: ['all', 'sf'], lat: 37.7924, lon: -122.3917, address: '155 Steuart St, San Francisco, CA 94105', neighborhood: 'Embarcadero', hours: 'Mon–Fri 11:30 AM–9 PM · Sat 11 AM–9 PM · Sun 11 AM–8:30 PM', jenNotes: 'Classic SF American saloon & grill right by the Embarcadero / Ferry Building (also has a Union St branch).', weatherFit: 'Indoor NYE backup; earlier tables showed 4:30–5:15 PM for five (Dec 27 evening PT check).', recDay: 'thu', recDayLabel: 'Thu, Dec 31 NYE backup', status: 'Option / Not booked', sfOffset: [16, 16], sfAnchor: 'start' },
     { id: 'house-of-prime-rib', name: 'House of Prime Rib', category: 'american', region: ['all', 'sf'], lat: 37.7934, lon: -122.4225, address: '1906 Van Ness Ave, San Francisco, CA 94109', neighborhood: 'Nob Hill / Van Ness', hours: 'Mon–Fri 4–10 PM · Sat–Sun 3:30–10 PM', jenNotes: 'SF landmark since 1949 — tableside-carved prime rib, Yorkshire pudding, martinis & fireplaces.', weatherFit: 'Arguably the single best storm-night dinner in SF.', recDay: 'tue', recDayLabel: 'Tue, Dec 29', status: 'Recommended', sfOffset: [-14, -12], sfAnchor: 'end' },
     { id: 'hog-island', name: 'Hog Island Oyster Co', category: 'american', region: ['all', 'sf'], lat: 37.7958, lon: -122.3933, address: '1 Ferry Building, #11, San Francisco, CA 94111', neighborhood: 'Embarcadero / Ferry Building', hours: 'Mon, Tue, Thu 11:30 AM–7 PM · Fri–Sun 11 AM–8 PM', jenNotes: 'Fresh local oysters, Manila clams, clam chowder & famous grilled cheese with Bay Bridge views.', weatherFit: 'Best on Sun Dec 27 dry window; indoor counter if breezy.', recDay: 'sun', recDayLabel: 'Sun, Dec 27', status: 'Recommended', sfOffset: [16, -2], sfAnchor: 'start' },
     { id: 'foreign-cinema', name: 'Foreign Cinema', category: 'american', region: ['all', 'sf'], lat: 37.7564, lon: -122.4193, address: '2534 Mission St, San Francisco, CA 94110', neighborhood: 'Mission', hours: 'Mon–Thu 5–9:30 PM · Fri 5–10 PM · Sat–Sun brunch & dinner', jenNotes: 'BOOKED Mon, Dec 28 at 7:45–8:45 PM PT (Evan, Beth, Jen, Will). Outdoor courtyard movie wall — ask for indoor/covered seating due to rain.', weatherFit: 'Rain forecast Mon night: confirm indoor or covered mezzanine seating.', recDay: 'mon', recDayLabel: 'Mon, Dec 28 · 7:45 PM PT', status: 'Booked', booked: true, sfOffset: [-16, 18], sfAnchor: 'end' },
     { id: 'ernest', name: 'Ernest', category: 'american', region: ['all', 'sf'], lat: 37.7634, lon: -122.4093, address: '1890 Bryant St, Suite 100, San Francisco, CA 94110', neighborhood: 'Mission', hours: 'Wed–Thu 5:30–9:30 PM · Fri–Sun 5–9:30 PM (Closed Mon–Tue)', jenNotes: 'Modern California dining with bold flavors & playful presentation (entrance on Florida & Mariposa).', weatherFit: 'Great NYE indoor dinner pick (closed Mon & Tue).', recDay: 'thu', recDayLabel: 'Thu, Dec 31 (NYE)', status: 'Recommended', sfOffset: [16, -12], sfAnchor: 'start' },
-    { id: 'deli-board', name: 'Deli Board', category: 'sandwiches', region: ['all', 'sf'], lat: 37.7776, lon: -122.4070, address: '1058 Folsom St, San Francisco, CA 94103', neighborhood: 'SoMa', hours: 'Check daily midday lunch hours (often sells out early)', jenNotes: 'Beloved SF sandwich shop known for stacked hot/cold specialty sandwiches on fresh rolls.', weatherFit: 'Quick indoor lunch pickup on Mon Dec 28 rainy SF day.', recDay: 'mon', recDayLabel: 'Mon, Dec 28', status: 'Recommended', sfOffset: [14, 12], sfAnchor: 'start' },
-    { id: 'baked-bear', name: 'Baked Bear', category: 'dessert', region: ['all', 'sf'], lat: 37.7981, lon: -122.4072, address: '303 Columbus Ave (North Beach) · Also 2824 Jones St (Fisherman’s Wharf)', neighborhood: 'North Beach / Fisherman’s Wharf', hours: 'Afternoon & evening dessert hours', jenNotes: 'Custom warm cookie & brownie ice cream sandwiches — officially endorsed by the Will Cone Photo!', weatherFit: 'Fun quick indoor treat stop before/after SF dinner.', recDay: 'mon', recDayLabel: 'Mon, Dec 28', status: 'Backup', sfOffset: [12, -16], sfAnchor: 'start' },
-    { id: 'alcatraz', name: 'Alcatraz Night Tour (Pier 33 / Island)', category: 'areas', region: ['all', 'sf'], lat: 37.8270, lon: -122.4230, address: 'Pier 33 Alcatraz Landing, Embarcadero at Bay St, San Francisco, CA 94111', neighborhood: 'San Francisco Bay / Pier 33', hours: 'Winter sunset departures: 3:50 PM or 4:45 PM (~2–3 hrs) · Behind the Scenes alt: 2:15 PM / 3:20 PM', jenNotes: 'Planned / Not yet booked. From $59.65/adult — includes Cellhouse Audio Tour &amp; round-trip ferry from Pier 33. Head straight to the open SF group dinner afterward! Behind the Scenes Tour (2:15 PM / 3:20 PM) is also an earlier-slot alternative.', weatherFit: 'Chilly &amp; windy on the boat, rain forecast Wed — wear warm rain layers!', recDay: 'wed', recDayLabel: 'Wed, Dec 30 (Afternoon/Eve)', status: 'Planned / Not yet booked', url: 'https://alcatrazcitycruises.com/tickets/alcatraz-night-tour', sfOffset: [14, 4], sfAnchor: 'start' },
+    { id: 'deli-board', name: 'Deli Board', category: 'sandwiches', region: ['all', 'sf'], lat: 37.7776, lon: -122.4070, address: '1058 Folsom St, San Francisco, CA 94103', neighborhood: 'SoMa', hours: 'Tue–Sun 11 AM–3 PM; closed Mondays (last order 2:50 PM or earlier if at capacity)', jenNotes: 'Beloved SF sandwich shop known for stacked hot/cold specialty sandwiches on fresh rolls.', weatherFit: 'Closed Mon Dec 28; do not plan Monday lunch here.', recDay: 'wed', recDayLabel: 'Tue–Sun only; closed Mon', status: 'Option', sfOffset: [14, 12], sfAnchor: 'start' },
+    { id: 'baked-bear', name: 'Baked Bear', category: 'dessert', region: ['all', 'sf'], lat: 37.7981, lon: -122.4072, address: '303 Columbus Ave (North Beach) · Also 2824 Jones St (Fisherman’s Wharf)', neighborhood: 'North Beach / Fisherman’s Wharf', hours: 'North Beach (303 Columbus): 11 AM–midnight; confirm holiday hours', jenNotes: 'Custom warm cookie & brownie ice cream sandwiches — officially endorsed by the Will Cone Photo!', weatherFit: 'Fun quick indoor treat stop before/after SF dinner.', recDay: 'mon', recDayLabel: 'Mon, Dec 28', status: 'Backup', sfOffset: [12, -16], sfAnchor: 'start' },
+    { id: 'alcatraz', name: 'Alcatraz Day Tour (Pier 33 / Island)', category: 'areas', region: ['all', 'sf'], lat: 37.8270, lon: -122.4230, address: 'Pier 33 Alcatraz Landing, Embarcadero at Bay St, San Francisco, CA 94111', neighborhood: 'San Francisco Bay / Pier 33', hours: 'Daytime only; earlier options 12:00, 12:30, 1:35 PM (check current availability)', jenNotes: 'Tentative / not booked. $47.95/adult per NPS; round-trip ferry and Cellhouse Audio Tour. Midday lunch conflict; Night and Behind the Scenes were sold out at the earlier check.', weatherFit: 'High Wind and Flood Watches; check operator status and favor an indoor alternative if unsafe.', recDay: 'wed', recDayLabel: 'Wed, Dec 30 (Afternoon/Eve)', status: 'Option / Not booked', url: 'https://alcatrazcitycruises.com/en-us/tickets/alcatraz-day-tour', sfOffset: [14, 4], sfAnchor: 'start' },
     { id: 'ferry-building', name: 'Ferry Building / Embarcadero', category: 'areas', region: ['all', 'sf'], lat: 37.7954, lon: -122.3936, address: '1 Ferry Building, San Francisco, CA 94105', neighborhood: 'Embarcadero', hours: 'Daily 6 AM–10 PM (shops/market vary)', jenNotes: 'Historic waterfront marketplace with artisan food stalls, coffee, and Bay Bridge views.', weatherFit: 'Great on Sun Dec 27 dry window OR as a covered stroll in light rain.', recDay: 'sun', recDayLabel: 'Sun, Dec 27', status: 'Recommended', sfOffset: [16, -20], sfAnchor: 'start' },
     { id: 'baker-beach', name: 'Baker Beach', category: 'areas', region: ['all', 'sf'], lat: 37.7932, lon: -122.4840, address: 'Gibson Rd / Lincoln Blvd, Presidio, San Francisco, CA', neighborhood: 'Presidio / Sea Cliff', hours: 'Daylight hours', jenNotes: 'Mile-long beach with iconic unobstructed views of the Golden Gate Bridge.', weatherFit: 'Sun Dec 27 ONLY (dry window). Skip Tue Dec 29 due to Coastal Flood Advisory.', recDay: 'sun', recDayLabel: 'Sun, Dec 27', status: 'Recommended', sfOffset: [0, 20], sfAnchor: 'middle' },
     { id: 'muir-woods', name: 'Muir Woods National Monument', category: 'areas', region: ['all', 'marin'], lat: 37.8966, lon: -122.5808, address: '1 Muir Woods Rd, Mill Valley, CA 94941', neighborhood: 'Marin County', hours: 'Daily 8 AM–4:30 PM (advance parking reservation required)', jenNotes: 'Towering coastal old-growth redwoods just north of the Golden Gate.', weatherFit: 'Caveat: wet weather / mud & slick boardwalks on rainy days.', recDay: 'sun', recDayLabel: 'Backup (Dry only)', status: 'Backup' },

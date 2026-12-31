@@ -875,6 +875,7 @@
     z-index:5;
     display:grid;
     grid-template-rows:minmax(0,1fr) auto;
+    grid-template-columns:minmax(0,1fr);
     width:100%;
     height:100vh;
     height:100svh;
@@ -922,6 +923,9 @@
     padding:12px 8px 4px;
   }
   .marquee-gabe {color:#fde047;text-shadow:1px 1px #be185d;font-size:1.42em;}
+  @media (orientation:portrait) {
+    .inferno-art { object-fit:cover; object-position:50% 0%; max-height:230vw; align-self:center; }
+  }
 </style>
 </head>
 <body>

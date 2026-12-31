@@ -854,6 +854,19 @@
   }
   .nye-callout strong { color: #9a3412; }
 
+
+  /* Official mock Big Rig tribunal bulletin — Dec 30 update. */
+  .tribunal { border:4px dashed #d51624; border-radius:16px; margin:18px 0 22px; padding:clamp(14px, 3vw, 27px); background:#fff3d8; color:#9b1220; text-align:center; box-shadow:0 5px 0 #111827; }
+  .tribunal-label { text-transform:uppercase; letter-spacing:.13em; font-size:13px; font-weight:950; }
+  .tribunal-title { margin:7px 0; font-size:clamp(31px, 7vw, 76px); font-weight:1000; color:#ce101c; line-height:1; text-shadow:2px 2px #fff,4px 4px #fde047; text-transform:uppercase; overflow-wrap:anywhere; }
+  .tribunal-slogan { margin:7px 0; font-size:clamp(19px, 4vw, 34px); font-weight:1000; color:#bf1420; line-height:1.2; }
+  .tribunal p { margin:9px 0; font-size:14px; font-weight:700; color:#441316; }
+  .gabe-vip { font-size:1.25em; font-weight:950; color:#5b21b6; text-shadow:1px 1px #fde047; white-space:nowrap; }
+  .gabe-banner { display:inline-block; font-weight:850; color:#31126b; background:#fef08a; border:2px solid #7c3aed; padding:7px 12px; border-radius:999px; margin-top:8px; }
+  .crewline { margin:7px 0 4px; color:#312e81; font-size:13px; font-weight:800; }
+  .trip-cancelled { color:#c4121f; font-weight:950; }
+  footer .gabe-vip {color:#fef08a;text-shadow:none;}
+  @media (max-width:600px) { .tribunal {padding:14px 9px;} .gabe-banner {line-height:1.35;font-size:13px;} }
 </style>
 </head>
 <body>
@@ -862,7 +875,7 @@
 
 <div class="marquee-bar" aria-hidden="true">
   <div class="marquee-track">
-    &#9733; BIG RIG TRUCKERS' BIG ADVENTURE &amp; GABE &#9733; &nbsp;&bull;&nbsp; &#128293; WILL-POWERED TRIP 2026–2027 &#128293; &nbsp;&bull;&nbsp; &#127783; WATCH OUT FOR RAIN, WILL! &#127783; &nbsp;&bull;&nbsp; &#127916; FOREIGN CINEMA BOOKED MON DEC 28 @ 7:45 PM &#127916; &nbsp;&bull;&nbsp; &#128054; MOZZ SITTER TOP PICKS: MON / THU / SAT &#128054; &nbsp;&bull;&nbsp; &#127863; 100% CERTIFIED LEGENDARY BAY AREA ICON &#127863; &nbsp;&bull;&nbsp;
+    &#9733; BIG RIG TRUCKERS' BIG ADVENTURE &amp; GABE &#9733; &nbsp;&bull;&nbsp; 🚨 JEN IS CANCELLED · SCANDAL &amp; SACRELICIOUS DISSENT 🚨 &nbsp;&bull;&nbsp; &#128293; WILL-POWERED TRIP 2026–2027 &#128293; &nbsp;&bull;&nbsp; &#127783; WATCH OUT FOR RAIN, WILL! &#127783; &nbsp;&bull;&nbsp; &#127916; FOREIGN CINEMA BOOKED MON DEC 28 @ 7:45 PM &#127916; &nbsp;&bull;&nbsp; &#128054; MOZZ SITTER TOP PICKS: MON / THU / SAT &#128054; &nbsp;&bull;&nbsp; &#127863; 100% CERTIFIED LEGENDARY BAY AREA ICON &#127863; &nbsp;&bull;&nbsp;
   </div>
 </div>
 
@@ -919,7 +932,7 @@
     </g>
   </svg>
 </div>
-        <p class="header-sub">Official Bay Area Plan &amp; Map for Jen &amp; Will's Visit · Hosted by Evan &amp; Beth · Home Base: Redwood City</p>
+        <p class="header-sub">Official Bay Area Plan &amp; Map · Will, <strong class="gabe-vip">GABE</strong>, Evan &amp; Beth · Home Base: Redwood City</p>
       </div>
       <div class="header-badges">
         <div class="starburst" title="Official seal of maximalist comedy">
@@ -937,6 +950,15 @@
 </header>
 
 <main class="container">
+
+  <section class="tribunal" aria-label="Official tongue-in-cheek Big Rig cancellation bulletin">
+    <div class="tribunal-label">🚨 SCANDAL &amp; SACRELICIOUS DISSENT 🚨</div>
+    <div class="tribunal-title">JEN IS CANCELLED</div>
+    <div class="tribunal-slogan">SHUN THE EARLY CHECKOUT!<br>OSTRACIZE THIS ITINERARY BETRAYAL!</div>
+    <p>Charge: abandoning the rig a day early. Verdict: Thursday's attendance revoked. Sentence: one (1) dramatically disappointed truck horn. All rulings are fictitious and expire after the joke.</p>
+    <div class="gabe-banner">🏆 <strong class="gabe-vip">GABE</strong> PROMOTED TO EXECUTIVE VICE PRESIDENT OF SHENANIGANS 🏆</div>
+    <p><strong>Thursday's official boys' crew:</strong> Will · <strong class="gabe-vip">GABE</strong> · Evan. New adventure coming soon. NYE at home.</p>
+  </section>
 
   <!-- Mozz Sitter Summary -->
   <div class="top-grid">
@@ -959,11 +981,11 @@
         </div>
         <div class="sitter-pill">
           <div class="s-day">Thu, Dec 31</div>
-          <div class="s-tag">YES · NYE</div>
-          <div class="s-note">Drop Mozz off before departure; pick up after returning and dropping friends at home. Sitter timing to confirm.</div>
+          <div class="s-tag">TBD · Local outing</div>
+          <div class="s-note">Sitter timing depends on the new local plan; confirm before departure.</div>
         </div>
       </div>
-      <div class="sitter-foot">Sun Dec 27: Skip / Optional (dry outdoor day) · Tue Dec 29: Skip (stay local — Gabe arrives!) · Fri Jan 1: Skip (10:58 AM SFO flight departure).</div>
+      <div class="sitter-foot">Sun Dec 27: Skip / Optional (dry outdoor day) · Tue Dec 29: Skip (stay local — <strong class="gabe-vip">GABE</strong> arrives!) · Fri Jan 1: Skip (10:58 AM SFO flight departure).</div>
     </section>
   </div>
 
@@ -974,9 +996,9 @@
     <div class="cs-title">Group Schedule Constraints</div>
     <div class="cs-items">
       <div class="cs-pill"><span class="cs-dot"></span>Will works until <strong>1:00 PM PT</strong> Monday and Tuesday; Wednesday morning work, then lunch plans.</div>
-      <div class="cs-pill"><span class="cs-dot" style="background:#7c3aed;"></span><strong>Gabe arrives at SFO</strong> Tue, Dec 29 · 11:50 AM PT · Terminal 1</div>
-      <div class="cs-pill"><span class="cs-dot" style="background:#e11d48;"></span>Will &amp; Jen <strong>lunch with friends</strong> Wed, Dec 30 (starts around noon–1 PM); group meets after lunch</div>
-      <div class="cs-pill"><span class="cs-dot" style="background:#0284c7;"></span>Will &amp; Jen <strong>depart Fri, Jan 1 at 10:58 AM PT</strong></div>
+      <div class="cs-pill"><span class="cs-dot" style="background:#7c3aed;"></span><strong class="gabe-vip">GABE</strong> arrived at SFO Tue, Dec 29 · 11:29 AM PT · Terminal 1</div>
+      <div class="cs-pill"><span class="cs-dot" style="background:#e11d48;"></span>Will &amp; Jen <strong>lunch with friends</strong> Wed, Dec 30 (starts around noon–1 PM); Beth, Evan &amp; <strong class="gabe-vip">GABE</strong> meet them after lunch</div>
+      <div class="cs-pill"><span class="cs-dot" style="background:#0284c7;"></span><span class="trip-cancelled">Jen departs a day early on Thu, Dec 31.</span> Will's Fri, Jan 1 flight is at 10:58 AM PT.</div>
     </div>
   </section>
 
@@ -1002,7 +1024,7 @@
     <div class="card-title" style="padding:0;"><span>⚠️ Weather watches</span><span class="rubber-stamp" style="color:#9a3412;">Check before travel</span></div>
     <p style="font-size:14px;margin:5px 0;"><strong>High Wind Watch:</strong> Tue Dec 29, 1 PM – Wed Dec 30, 4 PM PT. NWS forecasts possible 30–40 mph winds and gusts up to 60 mph in affected areas.</p>
     <p style="font-size:14px;margin:5px 0;"><strong>Flood Watch:</strong> Tue Dec 29, 1 PM – Sat Jan 2, 4 AM PT. Heavy rain may flood roads. Bayshore coastal flood alerts also apply around high tides.</p>
-    <p style="font-size:14px;margin:5px 0;"><strong>Plan around the weather:</strong> stay local Tuesday, favor indoor plans Wednesday, and make the Carmel drive conditional on safe roads Thursday. Never drive through floodwater.</p>
+    <p style="font-size:14px;margin:5px 0;"><strong>Plan around the weather:</strong> stay local Tuesday, favor indoor plans Wednesday, and favor a nearby indoor outing Thursday. Never drive through floodwater.</p>
     <p style="font-size:12px;color:#7c2d12;margin-top:8px;">Checked Dec 28 morning PT · <a href="https://beta.weather.gov/forecast/county/06075/" target="_blank" rel="noopener noreferrer">NWS San Francisco</a> · <a href="https://beta.weather.gov/forecast/county/06081/" target="_blank" rel="noopener noreferrer">NWS San Mateo</a> · <a href="https://www.weather.gov/mtr/" target="_blank" rel="noopener noreferrer">Latest alerts</a></p>
   </section>
   <section class="section" aria-label="Weather Forecast">
@@ -1097,7 +1119,7 @@
 
 <footer>
   <div class="container">
-    Big Rig Truckers' Big Adventure &amp; Gabe · Zero external CDN dependencies · Votes persist locally in your browser.
+    Big Rig Truckers' Big Adventure &amp; <strong class="gabe-vip">GABE</strong> · Zero external CDN dependencies · Votes persist locally in your browser.
   </div>
 </footer>
 
@@ -1156,8 +1178,8 @@
       id: 'tue', short: 'Tue Dec 29', full: 'Tuesday, Dec 29', dry: false, tempBay: 'Stormy', rainPct: '85%',
       bayDetail: 'Heavy rain; High Wind & Flood Watches start 1 PM', napa: '54/47°F (85% rain)', carmel: '61/49°F (tstorms)',
       sitter: 'Skip', sitterClass: 'skip',
-      theme: 'Gabe arrives! Stay local (Redwood City / Peninsula)',
-      note: "<strong>Will works until 1 PM.</strong><br><strong>Gabe arrives at SFO:</strong> JetBlue B6 15 from JFK (8:05 AM ET), scheduled to arrive 11:50 AM PT at Terminal 1. Aim for pickup around 12:15–12:30 PM, depending on live arrival and baggage. Keep the rest of the day flexible: once Will finishes work, stay local in Palo Alto (University Ave) or San Mateo (downtown shops, lunch, coffee). Hillsdale is an indoor fallback. Dinner nearby with all five; restaurant TBD, no reservations yet. <a href=\"https://beta.weather.gov/forecast/county/06081/\" target=\"_blank\" rel=\"noopener noreferrer\">High Wind and Flood Watches</a> start 1 PM; avoid unnecessary travel if conditions deteriorate.",
+      theme: '<strong class="gabe-vip">GABE</strong> ARRIVES! Stay local (Redwood City / Peninsula)',
+      note: "<strong>Will works until 1 PM.</strong><br><strong class=\"gabe-vip\">GABE</strong> arrived at SFO at 11:29 AM PT (JetBlue B6 15, Terminal 1). Keep the rest of the day flexible: once Will finishes work, stay local in Palo Alto (University Ave) or San Mateo (downtown shops, lunch, coffee). Hillsdale is an indoor fallback. Dinner nearby with Will, Jen, Beth, Evan and <strong class=\"gabe-vip\">GABE</strong>; restaurant TBD, no reservations yet. <a href=\"https://beta.weather.gov/forecast/county/06081/\" target=\"_blank\" rel=\"noopener noreferrer\">High Wind and Flood Watches</a> start 1 PM; avoid unnecessary travel if conditions deteriorate.",
       noteWarn: true,
       spots: ['redwood-city', 'palo-alto', 'san-mateo', 'sfo']
     },
@@ -1166,27 +1188,27 @@
       bayDetail: 'Heavy rain; High Wind Watch until 4 PM, Flood Watch ongoing', napa: '55/49°F (75% rain)', carmel: '63/59°F (tstorms, 1.51")',
       sitter: 'Stronger Opt (Eve)', sitterClass: 'opt',
       theme: 'Chinatown afternoon → China Live → Baked Bear → Mr. Tipple’s jazz',
-      note: "<strong>Morning:</strong> Will works; Evan free after 10:45 AM. Will &amp; Jen have lunch with friends starting around noon–1 PM.<br><strong>After lunch:</strong> Beth &amp; Evan meet Jen &amp; Will in SF, Chinatown / North Beach if weather permits. Gabe's participation TBD.<br><strong>~4:45 PM · PLANNED, not booked:</strong> <a href=\"https://chinalivesf.com/menu/\" target=\"_blank\" rel=\"noopener noreferrer\">China Live</a>. Early indoor dinner.<br><strong>After dinner:</strong> <a href=\"https://www.thebakedbear.com/locations/san-francisco/\" target=\"_blank\" rel=\"noopener noreferrer\">Baked Bear</a> at 303 Columbus for dessert if time allows.<br><strong>7–8:15 PM · PREFERRED, tickets TBD:</strong> <a href=\"https://mrtipplessf.com/calendar/\" target=\"_blank\" rel=\"noopener noreferrer\">Mr. Tipple’s Jazz Club</a>, Hannah Mayer Trio. No seats at the actual start were found for four or five in the December 28 check; limited-view options begin later. 8:45–10 PM set is a fallback; no tickets purchased. <strong>Weather:</strong> keep plans indoors and avoid flooded streets.",
+      note: "<strong>Morning:</strong> Will works; Evan free after 10:45 AM. Will &amp; Jen have lunch with friends starting around noon–1 PM.<br><strong>After lunch:</strong> Beth, Evan &amp; <strong class=\"gabe-vip\">GABE</strong> meet Jen &amp; Will in SF, Chinatown / North Beach if weather permits.<br><strong>~4:45 PM · PLANNED, not booked:</strong> <a href=\"https://chinalivesf.com/menu/\" target=\"_blank\" rel=\"noopener noreferrer\">China Live</a>. Early indoor dinner.<br><strong>After dinner:</strong> <a href=\"https://www.thebakedbear.com/locations/san-francisco/\" target=\"_blank\" rel=\"noopener noreferrer\">Baked Bear</a> at 303 Columbus for dessert if time allows.<br><strong>7–8:15 PM · PREFERRED, tickets TBD:</strong> <a href=\"https://mrtipplessf.com/calendar/\" target=\"_blank\" rel=\"noopener noreferrer\">Mr. Tipple’s Jazz Club</a>, Hannah Mayer Trio. No seats at the actual start were found for four or five in the December 28 check; limited-view options begin later. 8:45–10 PM set is a fallback; no tickets purchased. <strong>Weather:</strong> keep plans indoors and avoid flooded streets.",
        alcatrazCallout: "<div class=\"alc-head\"><strong>Wednesday reservation checklist</strong><span class=\"alc-badge\">NOT booked</span></div><div><strong>China Live:</strong> Dec 28 morning check showed 4:30, 4:45 and 5 PM indoor tables for five. <a href=\"https://www.opentable.com/r/china-live-san-francisco\" target=\"_blank\" rel=\"noopener noreferrer\">Check dinner availability ↗</a></div><div style=\"margin-top:6px;\"><strong>Mr. Tipple’s:</strong> 7 PM preferred; 8:45 PM backup. Prepaid, non-refundable tickets ($15–$30 per person), plus $20 food/beverage minimum. <a href=\"https://www.opentable.com/r/mr-tipples-jazz-club-san-francisco\" target=\"_blank\" rel=\"noopener noreferrer\">Check tickets ↗</a></div><div style=\"margin-top:6px;\">Alcatraz and other coastal stops are deferred due to wind, flood advisories and lunch timing. Deli Board is an optional pre-meetup stop only (closes at 3 PM).</div>",
       noteWarn: false,
       spots: ['china-live', 'baked-bear', 'mr-tipples', 'deli-board']
     },
     {
       id: 'thu', short: 'Thu Dec 31', full: 'Thursday, Dec 31 (NYE)', dry: false, tempBay: 'Showers', rainPct: '75%',
-      bayDetail: 'Showers / tstorms (~75%)', napa: '55/48°F (75% rain)', carmel: '61/53°F (tstorms)',
-      sitter: 'YES · NYE', sitterClass: 'yes',
-      theme: 'Carmel-by-the-Sea day trip → Cultura → ring in 2027 at home',
-      note: "<strong>Before 10 AM:</strong> Drop Mozz off with the dogsitter.<br><strong>10 AM:</strong> Depart Redwood City; allow ~2–2.5 hours if roads are safe.<br><strong>~12:30 PM:</strong> Lunch in Carmel; <a href=\"https://dametracafe.com/menu/\" target=\"_blank\" rel=\"noopener noreferrer\">Dametra Café</a> is an option, not booked.<br><strong>Afternoon:</strong> Explore Ocean Avenue, art galleries, shops, Carmel Plaza and <a href=\"https://www.carmelcalifornia.com/courtyards-in-carmel/\" target=\"_blank\" rel=\"noopener noreferrer\">hidden courtyards</a>. Optional <a href=\"https://carmelmission.org/plan-your-visit/\" target=\"_blank\" rel=\"noopener noreferrer\">Carmel Mission</a> (normally closes at 4 PM Thu).<br><strong>5 PM · PLANNED, not booked:</strong> <a href=\"https://www.culturacarmel.com/menu/food/\" target=\"_blank\" rel=\"noopener noreferrer\">Cultura</a> dinner for five.<br><strong>After dinner:</strong> Drive home, drop friends off, pick up Mozz from dogsitter, then celebrate New Year's Eve at home together!",
-       nyeCallout: "<strong>NYE dinner:</strong> Cultura showed a 5 PM indoor table for five on Dec 28 morning (card required, late cancellation penalty; confirm terms before booking). No reservation yet. <a href=\"https://www.opentable.com/r/cultura-comida-y-bebida-carmel\" target=\"_blank\" rel=\"noopener noreferrer\">Check Cultura ↗</a><br><strong>Weather contingency:</strong> <a href=\"https://beta.weather.gov/forecast/county/06053/\" target=\"_blank\" rel=\"noopener noreferrer\">Monterey County flood watch</a> through early Jan 2. Check <a href=\"https://quickmap.dot.ca.gov/\" target=\"_blank\" rel=\"noopener noreferrer\">Caltrans roads</a> Thursday morning and before return. Skip 17-Mile Drive, beaches and exposed coast in hazardous conditions. If driving is unsafe, stay local and celebrate at home.",
+      bayDetail: 'Rain — favor nearby indoor options', napa: '55/48°F (75% rain)', carmel: '61/53°F (tstorms)',
+      sitter: 'TBD · local', sitterClass: 'opt',
+      theme: 'THE THREE TRUCKATEERS — local adventure, then NYE at home',
+      note: "<span class=\"trip-cancelled\">JEN IS CANCELLED — early departure edition.</span><br><strong>The official trio:</strong> Will, Evan and <strong class=\"gabe-vip\">GABE</strong>.<br><strong>Daytime:</strong> Ridiculous adventure within an hour of Redwood City; specific activity to be chosen. No bookings yet. Carmel / Cultura plan superseded.<br><strong>Evening:</strong> Head home for dinner, cookies and ringing in 2027! Confirm Mozz's sitter needs once the day plan is chosen.",
+      nyeCallout: "<strong>New Year’s Eve:</strong> Celebration at home. <strong>Weather contingency:</strong> Favor indoor activities nearby; avoid flooded roads and exposed coast. <a href=\"https://quickmap.dot.ca.gov/\" target=\"_blank\" rel=\"noopener noreferrer\">Caltrans road conditions ↗</a>",
       noteWarn: false,
-      spots: ['carmel', 'dametra', 'cultura', 'redwood-city']
+      spots: ['redwood-city']
     },
     {
       id: 'fri', short: 'Fri Jan 1', full: 'Friday, Jan 1 (New Year’s)', dry: false, tempBay: 'Lt. Rain', rainPct: '75%',
       bayDetail: 'Light rain (~75%)', napa: '51/45°F (75% rain)', carmel: '58/50°F (tstorms)',
       sitter: 'Skip', sitterClass: 'skip',
-      theme: 'Departure Day — Will & Jen fly out at 10:58 AM PT',
-      note: 'Early morning SFO drop-off; allow extra travel time for rain and possible flooding. Note: Sat, Jan 2 is no longer part of Jen & Will’s visit.',
+      theme: 'Departure Day — Will flies out at 10:58 AM PT',
+      note: 'Early morning SFO drop-off for Will; allow extra travel time for rain and possible flooding. <strong class="gabe-vip">GABE</strong> is part of the farewell crew; onward plans TBD. Jen departed a day early.',
       noteWarn: false,
       spots: ['redwood-city']
     }
@@ -1219,14 +1241,14 @@
     { id: 'tiburon', name: 'Tiburon', category: 'areas', region: ['all', 'marin'], lat: 37.8736, lon: -122.4567, address: 'Main St & Shoreline Park, Tiburon, CA 94920', neighborhood: 'Marin County', hours: 'Daytime stroll & ferry access', jenNotes: 'Charming waterfront peninsula with SF skyline and Angel Island views (paired with Sausalito).', weatherFit: 'Ideal on Sun Dec 27 dry window (~58°F partly sunny).', recDay: 'sun', recDayLabel: 'Sun, Dec 27', status: 'Recommended' },
     {"id":"palo-alto","name":"Downtown Palo Alto","category":"areas","region":["all"],"lat":37.4447,"lon":-122.1615,"address":"University Avenue, Palo Alto, CA","neighborhood":"Peninsula","hours":"Merchant hours vary","jenNotes":"Flexible Tuesday stop: lunch, coffee, shops after Gabe’s arrival and Will finishes work.","weatherFit":"Indoor options; stay local if roads deteriorate.","recDay":"tue","recDayLabel":"Tue, Dec 29 · Flexible","status":"Option"},
     {"id":"san-mateo","name":"Downtown San Mateo","category":"areas","region":["all"],"lat":37.563,"lon":-122.3255,"address":"Downtown San Mateo, CA","neighborhood":"Peninsula","hours":"Merchant hours vary","jenNotes":"Flexible local lunch and coffee option convenient for SFO pickup. Hillsdale Shopping Center is an indoor alternative.","weatherFit":"Choose indoors; avoid unnecessary driving in storms.","recDay":"tue","recDayLabel":"Tue, Dec 29 · Flexible","status":"Option"},
-    {"id":"sfo","name":"SFO Airport","category":"areas","region":["all"],"lat":37.6213,"lon":-122.379,"address":"San Francisco International Airport, CA","neighborhood":"Airport","hours":"JetBlue B6 15 · scheduled arrival 11:50 AM PT · Terminal 1","jenNotes":"Aim for pickup around 12:15–12:30 PM, subject to flight arrival and baggage. Jen and Will depart Friday morning at 10:58 AM.","weatherFit":"Monitor flight and road conditions before leaving.","recDay":"tue","recDayLabel":"Tue, Dec 29 · 11:50 AM arrival","status":"Planned"},
+    {"id":"sfo","name":"SFO Airport","category":"areas","region":["all"],"lat":37.6213,"lon":-122.379,"address":"San Francisco International Airport, CA","neighborhood":"Airport","hours":"JetBlue B6 15 · arrived 11:29 AM PT · Terminal 1","jenNotes":"Gabe arrived Tuesday; Jen departs Thursday and Will departs Friday morning at 10:58 AM.","weatherFit":"Monitor flight and road conditions before leaving.","recDay":"tue","recDayLabel":"Tue, Dec 29 · 11:29 AM arrival","status":"Planned"},
     {"id":"mr-tipples","name":"Mr. Tipple’s Jazz Club","category":"areas","region":["all","sf"],"lat":37.7759,"lon":-122.4194,"address":"39 Fell St, San Francisco, CA 94102","neighborhood":"Civic Center / Hayes Valley","hours":"Wed shows 7–8:15 PM and 8:45–10 PM","jenNotes":"Hannah Mayer Trio. 7 PM preferred; later set backup. Tickets prepaid and nonrefundable, $15–$30 each plus $20 food/beverage minimum; no tickets purchased.","weatherFit":"Indoor jazz option.","recDay":"wed","recDayLabel":"Wed, Dec 30 · 7 PM preferred","status":"Planned / Tickets TBD","url":"https://mrtipplessf.com/calendar/","sfOffset":[-15,-30],"sfAnchor":"end"},
     {"id":"dametra","name":"Dametra Café","category":"other-dining","region":["all","carmel"],"lat":36.55492,"lon":-121.92343,"address":"Ocean Avenue & Lincoln Street, Carmel-by-the-Sea, CA","neighborhood":"Carmel village","hours":"Daily 11 AM–11 PM; lunch from 11 AM","jenNotes":"Possible lunch stop; Mediterranean cuisine and vegetarian options. No reservation.","weatherFit":"Indoor option.","recDay":"thu","recDayLabel":"Thu, Dec 31 · Lunch option","status":"Option / Not booked","url":"https://dametracafe.com/menu/"},
-    {"id":"cultura","name":"Cultura Comida y Bebida","category":"other-dining","region":["all","carmel"],"lat":36.557,"lon":-121.922,"address":"Dolores St between 5th & 6th, Su Vecino Courtyard, Carmel-by-the-Sea, CA","neighborhood":"Carmel village","hours":"Dinner from 5 PM","jenNotes":"Selected NYE dinner for five: Oaxaca-inspired food, squash enchiladas, black bean tacos. 5 PM was available Dec 28 morning; no reservation made.","weatherFit":"Indoor table preferred; weather-dependent trip.","recDay":"thu","recDayLabel":"Thu, Dec 31 · 5 PM planned","status":"Planned / Not booked","url":"https://www.culturacarmel.com/menu/food/"},
+    {"id":"cultura","name":"Cultura Comida y Bebida","category":"other-dining","region":["all","carmel"],"lat":36.557,"lon":-121.922,"address":"Dolores St between 5th & 6th, Su Vecino Courtyard, Carmel-by-the-Sea, CA","neighborhood":"Carmel village","hours":"Dinner from 5 PM","jenNotes":"Previous NYE dinner option; no reservation made. Superseded by home celebration.","weatherFit":"Indoor table preferred; weather-dependent trip.","recDay":"thu","recDayLabel":"Future option","status":"Deferred / Not booked","url":"https://www.culturacarmel.com/menu/food/"},
     { id: 'napa-sonoma', name: 'Napa / Sonoma (Wine Country)', category: 'areas', region: ['all', 'napa'], lat: 38.2975, lon: -122.2869, address: 'Napa & Sonoma Valleys, CA', neighborhood: 'Wine Country', hours: 'Most tasting rooms 10 AM–5 PM (reservations advised)', jenNotes: 'Classic wine-country day trip north of the Bay. St. Helena wineries are ~30 min further up Hwy 29.', weatherFit: 'Best for a future dry-weather day trip (outside this visit).', recDay: 'thu', recDayLabel: 'Thu, Dec 31 (NYE) / Future', status: 'Recommended' },
-    { id: 'monterey', name: 'Monterey', category: 'areas', region: ['all', 'carmel'], lat: 36.6002, lon: -121.8947, address: 'Monterey, CA 93940', neighborhood: 'Monterey Peninsula', hours: 'Day trip (~1 hr 50 min south of Redwood City)', jenNotes: 'Cannery Row, Monterey Bay Aquarium & coastal harbor.', weatherFit: 'Tentative Thu, Dec 31 NYE day trip (watch showers).', recDay: 'thu', recDayLabel: 'Thu, Dec 31 (NYE) / Future', status: 'Recommended' },
+    { id: 'monterey', name: 'Monterey', category: 'areas', region: ['all', 'carmel'], lat: 36.6002, lon: -121.8947, address: 'Monterey, CA 93940', neighborhood: 'Monterey Peninsula', hours: 'Day trip (~1 hr 50 min south of Redwood City)', jenNotes: 'Cannery Row, Monterey Bay Aquarium & coastal harbor.', weatherFit: 'Future dry-weather option; local adventure preferred for NYE.', recDay: 'thu', recDayLabel: 'Thu, Dec 31 (NYE) / Future', status: 'Recommended' },
     { id: 'pebble-beach', name: 'Pebble Beach', category: 'areas', region: ['all', 'carmel'], lat: 36.5663, lon: -121.9466, address: '17-Mile Drive, Pebble Beach, CA 93953', neighborhood: 'Monterey Peninsula', hours: 'Daylight scenic drive', jenNotes: 'Iconic 17-Mile Drive, Lone Cypress & oceanfront golf links.', weatherFit: 'Deferred in hazardous coastal weather.', recDay: 'thu', recDayLabel: 'Thu, Dec 31 (NYE) / Future', status: 'Deferred' },
-    { id: 'carmel', name: 'Carmel-by-the-Sea', category: 'areas', region: ['all', 'carmel'], lat: 36.5552, lon: -121.9233, address: 'Ocean Ave, Carmel-by-the-Sea, CA 93921', neighborhood: 'Monterey Peninsula', hours: 'Day trip (~2 hr south of Redwood City)', jenNotes: 'Storybook village with boutiques, galleries, cozy courtyard dining & white-sand beach.', weatherFit: 'Planned Thursday weather-dependent day trip; enjoy indoor shops and galleries.', recDay: 'thu', recDayLabel: 'Thu, Dec 31 (NYE)', status: 'Planned / Weather dependent' },
+    { id: 'carmel', name: 'Carmel-by-the-Sea', category: 'areas', region: ['all', 'carmel'], lat: 36.5552, lon: -121.9233, address: 'Ocean Ave, Carmel-by-the-Sea, CA 93921', neighborhood: 'Monterey Peninsula', hours: 'Day trip (~2 hr south of Redwood City)', jenNotes: 'Storybook village with boutiques, galleries, cozy courtyard dining & white-sand beach.', weatherFit: 'Previous day-trip option, now deferred; local adventure preferred.', recDay: 'thu', recDayLabel: 'Thu, Dec 31 (NYE)', status: 'Deferred' },
     { id: 'rombauer', name: 'Rombauer Vineyards', category: 'wineries', region: ['all', 'napa'], lat: 38.5483, lon: -122.4920, address: '3522 Silverado Trail N, St. Helena, CA 94574', neighborhood: 'St. Helena, Napa Valley', hours: 'Daily 10 AM–5 PM', jenNotes: 'Jen’s notes: affordable tastings, buttery Chardonnay & great Zinfandel.', weatherFit: 'Best on Future dry day trip (outside Dec 27 – Jan 1 window).', recDay: 'thu', recDayLabel: 'Thu, Dec 31 (NYE) / Future', status: 'Recommended' },
     { id: 'axr', name: 'AXR Napa Valley', category: 'wineries', region: ['all', 'napa'], lat: 38.5303, lon: -122.5048, address: '3199 St. Helena Hwy N, St. Helena, CA 94574', neighborhood: 'St. Helena, Napa Valley', hours: 'By appointment (check availability)', jenNotes: 'Jen’s notes: beautiful property & great wine.', weatherFit: 'Future dry-day option; indoor tasting room is an alternative when conditions allow.', recDay: 'thu', recDayLabel: 'Thu, Dec 31 (NYE) / Future', status: 'Recommended' },
     { id: 'v-sattui', name: 'V. Sattui Winery', category: 'wineries', region: ['all', 'napa'], lat: 38.4892, lon: -122.4477, address: '1111 White Ln, St. Helena, CA 94574', neighborhood: 'St. Helena, Napa Valley', hours: 'Daily 9:30 AM–5 PM', jenNotes: 'Jen’s notes: Italian deli for lunch, picnic & wander through vineyards.', weatherFit: 'Future dry day trip (outside Dec 27 – Jan 1 window).', recDay: 'thu', recDayLabel: 'Thu, Dec 31 (NYE) / Future', status: 'Recommended' }
@@ -1674,6 +1696,7 @@
       <div class="detail-notes">
         <strong style="font-size:11.5px;text-transform:uppercase;letter-spacing:0.06em;color:var(--ink-muted);display:block;margin-bottom:4px;">Notes</strong>
         ${p.jenNotes}
+        ${['tue','wed','thu','fri'].includes(p.recDay) && !/^Deferred/.test(p.status) ? '<div class="crewline">★ <strong class="gabe-vip">GABE</strong> tour era</div>' : ''}
       </div>
       <div class="detail-actions">
         <button type="button" class="vote-btn ${isVoted ? 'voted' : ''}" id="btn-detail-vote">${isVoted ? '★ Locked in!' : '☆ Vote / Lock in'}</button>
@@ -1703,6 +1726,7 @@
           <span class="wc-sitter ${d.sitterClass}" style="white-space:nowrap;">Mozz: ${d.sitter}</span>
         </div>
         <div class="day-theme">${d.theme}</div>
+        ${['tue','wed','thu','fri'].includes(d.id) ? '<div class="crewline">★ ' + '<strong class="gabe-vip">GABE</strong>' + ' TOUR ERA · Certified crew member</div>' : ''}
         <div class="day-note ${d.noteWarn ? 'warn' : ''}">${d.note}</div>${d.alcatrazCallout ? `<div class="alcatraz-callout">${d.alcatrazCallout}</div>` : ''}${d.nyeCallout ? `<div class="nye-callout">${d.nyeCallout}</div>` : ''}
         <div class="day-spots">${spotChips}</div>
       </article>`;
@@ -1725,7 +1749,7 @@
           <button type="button" class="pc-star ${isVoted ? 'active' : ''}" data-vote="${p.id}" aria-label="Toggle favorite for ${p.name}">${isVoted ? '★' : '☆'}</button>
         </div>
         <div class="pc-sub">${p.neighborhood} · ${p.recDayLabel}</div>
-        <div class="pc-note">${p.jenNotes}</div>
+        <div class="pc-note">${p.jenNotes}${['tue','wed','thu','fri'].includes(p.recDay) && !/^Deferred/.test(p.status) ? '<div class="crewline">★ <strong class="gabe-vip">GABE</strong> tour era</div>' : ''}</div>
         <div class="pc-badges">
           <span class="mini-badge" style="color:${cat.color};background:${cat.color}14;">${cat.label}</span>
           <span class="mini-badge ${p.booked ? 'booked' : ''}">${p.status}</span>
@@ -1789,7 +1813,7 @@
     const names = PLACES.filter(p => state.votes.has(p.id)).map(p => `- ${p.name} (${p.recDayLabel})`);
     const text = `Big Rig Truckers' Big Adventure & Gabe — Shortlist (${names.length} picks):\n` +
       (names.length ? names.join('\n') : '(No picks locked in yet)') +
-      '\n\nMozz Sitter Recommended Days: Mon Dec 28 (Top Pick), Thu Dec 31 (NYE), Wed Dec 30 (Optional Evening).';
+      '\n\nMozz Sitter Recommended Days: Mon Dec 28 (Top Pick), Thu Dec 31 (TBD local outing), Wed Dec 30 (Optional Evening).';
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(text).then(() => showToast('Shortlist copied to clipboard!')).catch(() => fallbackCopy(text));
     } else fallbackCopy(text);
